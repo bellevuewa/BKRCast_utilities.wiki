@@ -42,7 +42,7 @@ BKRTMTAZ | integer || TAZ ID in BKR trip model definition
 
 # Available Functions
 ## Data Preparation and Summary
-### [Preprocess Land Use Data for BKRCast](Preprocess_Land_Use_Data_for_BKRCast)
+### [Preprocess Land Use Data for BKRCast](Preprocess-Land-Use-Data-for-BKRCast)
 Prepare input files from the partner cities for processing.
 
 ### Summarize a Parcel File
@@ -52,19 +52,19 @@ Summarize a parcel file.
 Summarize a synthetic population file.
 
 ## Parcel Data
-### [Allocate Hhs to Parcel](Allocate_Hhs_to_Parcel)
+### [Allocate Hhs to Parcel](Allocate-Hhs-to-Parcel)
 Assign each synthesized household to parcel.
 
-### [Assemble a New Parcel Data from Different Parcel Files](Assemble_New_Parcel_Data_from_Different_Parcel_Files)
+### [Assemble a New Parcel Data from Different Parcel Files](Assemble-New-Parcel-Data_from-Different-Parcel-Files)
 Merge multiple parcel files from different cities. These parcel files should have the same data format, and no scaling and rounding are needed.
 
-### [Process Parcel Data from Partner Cities](Process_Parcel_Data_from_Partner_Cities)
+### [Process Parcel Data from Partner Cities](Process-Parcel-Data-from-Partner-Cities)
 Create a complete parcel file from the inputs from partner cities. Inputs can be in different data format. 
 
 ## Synthetic Population
-### [Generate Control File for PopSim](Generate_Control_File_for_PopSim)
+### [Generate Control File for PopSim](Generate_Control-File-for-PopSim)
 Create control file for PopulationSim to generate synthetic population.  
 
 
-### [WFH COB Method](WFH_COB_Method)
+### [WFH COB Method](WFH-COB-Method)
 Identify telecommuting workers using the COB WHF method.
