@@ -40,7 +40,7 @@ Parcel data (job data) needs to be scaled by total jobs to match the inputs from
 ## Sync Synthetic Population
 Transfer number of households by parcel from synthetic population to the parcel file.
 
-## Parcel-based Input Data
+## Parcel-based Input Data Format
 The following columns must be included in the file.   
 
 
@@ -54,6 +54,6 @@ Subarea | Subarea ID | optional
 SubareaName | Subarea name | optional  
 
 
-## BKRCastTAZ-based Input Data
+## BKRCastTAZ-based Input Data Format
 
-## BKRTMTAZ-based Input Data
+## BKRTMTAZ-based Input Data Format
