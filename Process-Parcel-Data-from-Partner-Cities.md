@@ -55,5 +55,20 @@ SubareaName | Subarea name | optional
 
 
 ## BKRCastTAZ-based Input Data Format
+The following columns must be included.
+
+Columns | Description | Notes |
+--------|-------------|-------|
+BKRCastTAZ| BKRCast TAZ | primary ID  
+ControlTotalJobs | Total Jobs by TAZ | 
+
 
 ## BKRTMTAZ-based Input Data Format
+The following columns must be included.
+
+Columns | Description | Notes |
+--------|-------------|-------|
+BKRTMTAZ| BKR Trip Model TAZ | primary ID  
+ControlTotalJobs | Total Jobs by TAZ | 
+
+
