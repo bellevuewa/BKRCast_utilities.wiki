@@ -62,7 +62,7 @@ Merge multiple parcel files from different cities. These parcel files should hav
 Create a complete parcel file from the inputs from partner cities. Inputs can be in different data format. 
 
 ## Synthetic Population
-### [Generate Control File for PopSim](Generate_Control-File-for-PopSim)
+### [Generate Control File for PopSim](Generate-Control-File-for-PopSim)
 Create control file for PopulationSim to generate synthetic population.  
 
 
