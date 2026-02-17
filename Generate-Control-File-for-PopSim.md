@@ -129,5 +129,16 @@ MFUnits | number of mult-family housing units | parcel data
 
 
 ## Output File Format
-### control file for PopulationSim
+### Control File for PopulationSim
 The output control file maintains the same file structure as the [control file template](Generate-Control-File-for-PopSim#select-popsim-control-file-template). The fields `hh_bg_weight` and `pers_bg_weight` are updated to reflect the revised household and person totals, respectively.
+
+## Household Allocation Guide File
+The guide file is named as `ACS2016_{horizon_year}_{scenario_name}_final_hhs_by_parcels.csv`. 
+
+Columns | Description | Notes |
+--------|-------------|-------|
+PSRC_ID | parcel ID | primary ID  
+GEOID10 | census blockgroup id for 2010 | 
+BKRCastTAZ | TAZ ID|
+total_hhs | total households in a parcel 
+
