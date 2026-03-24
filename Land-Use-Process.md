@@ -68,3 +68,19 @@ Create control file for PopulationSim to generate synthetic population.
 
 ### [WFH COB Method](WFH-COB-Method)
 Identify telecommuting workers using the COB WHF method.
+
+## Update Parking Cost
+Update a parcel file with new parking cost defined by a parking cost file and a parking ensemble file.  
+
+### Parking Ensemble
+Parking ensemble `gz` is used to define parking zones in the PSRC region. This ensemble is defined SoundCast and the same parking zones are adopted in BKRCast. The parking ensemble file is exported from EMME and use EMME's ensemble transaction file format.  
+
+<img width="661" height="188" alt="image" src="https://github.com/user-attachments/assets/95b92c9b-1cad-4513-ae2a-11c4c20bb955" />
+
+### Parking Cost File
+Attribute Name | Data Type | Description
+---------------|-----------|-----------
+ENS  | string | ensemble `gz`
+HR_COST | integer | hourly parking cost in cents
+DAY_COST | integer | daily parking cost in cents
+year | integer | parking cost effective year
